@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spoke & Mend — Bike Repair</title>
+<meta name="claude:search" content="A simple one-page website for a small fictional neighborhood bicycle repair shop. Visitors can read the services and prices, opening hours and how to drop off a bike. Bold cobalt and sunflower-yellow look with a big spinning wheel graphic. A small business landing page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBFAF7;--ink:#1B1E2B;--muted:#5A5F73;--blue:#1F3FA8;--sun:#F2C230;--line:#E3E1DA;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14172A;--ink:#F1F0EA;--muted:#A9ADC2;--blue:#7C95F0;--line:#2C3150;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14172A;--ink:#F1F0EA;--muted:#A9ADC2;--blue:#7C95F0;--line:#2C3150;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:center;padding:4rem 0 3rem}
+h1{font-size:clamp(3rem,10vw,6.5rem);font-weight:800;line-height:.92;letter-spacing:-.03em;color:var(--blue)}
+.lede{font-size:1.25rem;max-width:32ch;margin-top:1.25rem;color:var(--muted)}
+.wheel{width:clamp(8rem,22vw,14rem);aspect-ratio:1;border-radius:50%;border:.9rem solid var(--ink);
+background:repeating-conic-gradient(var(--ink) 0 1deg,transparent 1deg 22.5deg),radial-gradient(circle,var(--sun) 0 14%,transparent 15%);
+animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.wheel{animation:none}}
+.btn{display:inline-block;margin-top:2rem;background:var(--sun);color:#1B1E2B;font-weight:600;padding:.85rem 1.4rem;border-radius:999px;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+section{padding:2.5rem 0;border-top:2px solid var(--ink)}
+h2{font-size:1.75rem;margin-bottom:1rem}
+.price{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:1.1rem}
+.price span:last-child{font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem}
+p{max-width:60ch}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media (max-width:40rem){header{grid-template-columns:1fr}.wheel{order:-1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Spoke<br>& Mend</h1>
+    <p class="lede">A small repair shop for everyday bikes. Drop it off in the morning, ride it home tonight.</p>
+    <a class="btn" href="#visit">Plan a visit</a>
+  </div>
+  <div class="wheel" aria-hidden="true"></div>
+</header>
+
+<section>
+  <h2>What we fix</h2>
+  <div class="price"><span>Flat tire repair</span><span>$12</span></div>
+  <div class="price"><span>Brake tune-up</span><span>$25</span></div>
+  <div class="price"><span>Gear adjustment</span><span>$30</span></div>
+  <div class="price"><span>Full service</span><span>$70</span></div>
+</section>
+
+<section id="visit" class="cols">
+  <div>
+    <h2>Hours</h2>
+    <p>Monday to Friday, 8am–6pm<br>Saturday, 9am–2pm<br>Closed Sunday</p>
+  </div>
+  <div>
+    <h2>Drop off</h2>
+    <p>No appointment needed. Bring your bike in, tell us what’s wrong, and we’ll text you when it’s ready.</p>
+  </div>
+</section>
+
+<footer>© 2026 Spoke & Mend. Made with grease and patience.</footer>
+</div>
+</body>
+</html>
